@@ -75,7 +75,7 @@ You can download my CV [**here**](files/cv/CV_Giometti.pdf){target="_blank" rel=
   Banco de España Working Paper No. 2619; CEPR Discussion Paper No. 21728
 </span>
 
-*Conditionally Accepted*, **Review of Finance**.
+*Accepted*, **Review of Finance**.
 
 ::: {.research-description}
 Electronic invoicing (eInvoicing) makes invoices standardized, verifiable, and hard to falsify. We document its effects on banks' information and lending decisions using administrative credit data in a difference-in-differences design that exploits a regional eInvoicing mandate. Credit reallocates toward firms already relying on invoice-based financing (“invoice firms”). Invoice firms obtain more and cheaper invoice credit, with an overall credit expansion, while non-invoice firms borrow less at higher rates. Consistent with differential changes in banks' pricing and risk-ranking behavior, dispersion in loan rates and banks' risk assessments widens for invoice firms relative to non-invoice firms, and the predictive accuracy of these assessments relatively improves (worsens) for (non-)invoice firms. Overall, eInvoicing reshapes credit allocation, with uneven effects across borrowers.
