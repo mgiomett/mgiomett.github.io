@@ -170,7 +170,7 @@ How do energy-price shocks transmit through credit markets? Using Spanish credit
 
 **Platform Credit, Advertising, and Customer Capital** by Matthias Efing, Yi Huang, Ruobing Han, Qi Sun, Daniel Yi Xu, *EUROFIDAI-ESSEC Paris December 2025 Finance Meeting* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_ESSEC_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
-**How Do Lenders Manage Collateral Illiquidity?** by Francisco Amaral and Gianmarco Ruzzier, *10th MadBar Workshop on Banking and Corporate Finance* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_MadBar_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
+**How Do Lenders Manage Collateral Illiquidity?** by Francisco Amaral and Gianmarco Ruzzier, *10th MadBar Workshop on Banking and Corporate Finance* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_Madbar_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
 **Poison Bonds** by Rex Wang Renjie and Shuo Xia, *Third Aarhus Workshop on Strategic Interaction in Corporate Finance* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_Aarhus_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
