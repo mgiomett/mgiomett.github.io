@@ -162,9 +162,9 @@ How do energy-price shocks transmit through credit markets? Using Spanish credit
 ::: {.discussion-list}
 **Managerial Attention to Financial Markets: Evidence from Managers' Own Discussion** by Ran Zhenkai, *EUROFIDAI-ESSEC Paris December 2026 Finance Meeting*
 
-**Screening Precision, Collateral, and Credit Reallocation** by Franco Fiordelisi, Angela Maddaloni, David Marques-Ibanez, Manju Puri, Francesco Stentella Lopes, *Third Czech National Bank Workshop on Financial Stability and Macroprudential Policy*
+**Screening Precision, Collateral, and Credit Reallocation** by Franco Fiordelisi, Angela Maddaloni, David Marques-Ibanez, Manju Puri, Francesco Stentella Lopes, *Third Czech National Bank Workshop on Financial Stability and Macroprudential Policy* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_CNB_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
-**Geopolitical Risk and Lending: Evidence from U.S. Technology Export Controls and the Market for Syndicated Loans** by Fabiana Gomez, Doni Prasetyo, Klaus Schaeck, *2026 International Workshop on Financial System Architecture & Stability*
+**Geopolitical Risk and Lending: Evidence from U.S. Technology Export Controls and the Market for Syndicated Loans** by Fabiana Gomez, Doni Prasetyo, Klaus Schaeck, *2026 International Workshop on Financial System Architecture & Stability* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_IWFSAS_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
 **Endogenous Bank Risk Heterogeneity and the Anatomy of Systemic Fragility** by Jorge Abad, David Martinez-Miera, Javier Suarez, *33rd Finance Forum of the Spanish Finance Association*
 

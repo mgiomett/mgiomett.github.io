@@ -257,7 +257,7 @@ a:focus {
 }
 
 /* Full-size, non-clickable brackets */
-.paper-entry h3 .paper-resource {
+:is(.paper-entry h3, .discussion-list) .paper-resource {
   display: inline-flex;
   align-items: center;
   color: #2f6f73;
@@ -267,16 +267,16 @@ a:focus {
   white-space: nowrap;
 }
 
-.paper-entry h3 .paper-resource::before {
+:is(.paper-entry h3, .discussion-list) .paper-resource::before {
   content: "[";
 }
 
-.paper-entry h3 .paper-resource::after {
+:is(.paper-entry h3, .discussion-list) .paper-resource::after {
   content: "]";
 }
 
 /* Smaller clickable text inside the brackets */
-.paper-entry h3 .paper-resource a {
+:is(.paper-entry h3, .discussion-list) .paper-resource a {
   display: inline-block;
   margin: 0 0.04em;
   color: inherit;
@@ -289,8 +289,8 @@ a:focus {
   text-underline-offset: 0.15em;
 }
 
-.paper-entry h3 .paper-resource a:hover,
-.paper-entry h3 .paper-resource a:focus {
+:is(.paper-entry h3, .discussion-list) .paper-resource a:hover,
+:is(.paper-entry h3, .discussion-list) .paper-resource a:focus {
   color: #1f4f52;
 }
 
@@ -452,6 +452,14 @@ a:focus {
   margin: 0 0 var(--space-between-discussions);
 }
 
+/* Match the bracket size used by paper titles */
+.discussion-list .paper-resource {
+  font-size: 1.05rem;
+}
+.discussion-list a.discussion-slides:hover {
+  color: #1f4f52;
+}
+
 /* =========================================================
    Footer
    ========================================================= */
@@ -543,7 +551,7 @@ a:focus {
     vertical-align: baseline;
   }
 
-  .paper-entry h3 .paper-resource {
+  :is(.paper-entry h3, .discussion-list) .paper-resource {
     display: inline-flex;
     align-items: center;
     margin: 0 0.12rem 0 0;
@@ -555,11 +563,11 @@ a:focus {
     white-space: nowrap;
   }
 
-  .paper-entry h3 .paper-resource:last-child {
+  :is(.paper-entry h3, .discussion-list) .paper-resource:last-child {
     margin-right: 0;
   }
 
-  .paper-entry h3 .paper-resource a {
+  :is(.paper-entry h3, .discussion-list) .paper-resource a {
     display: inline-block;
     margin: 0 0.035em;
     color: inherit;
