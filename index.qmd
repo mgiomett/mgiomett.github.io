@@ -166,13 +166,13 @@ How do energy-price shocks transmit through credit markets? Using Spanish credit
 
 **Geopolitical Risk and Lending: Evidence from U.S. Technology Export Controls and the Market for Syndicated Loans** by Fabiana Gomez, Doni Prasetyo, Klaus Schaeck, *2026 International Workshop on Financial System Architecture & Stability* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_IWFSAS_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
-**Endogenous Bank Risk Heterogeneity and the Anatomy of Systemic Fragility** by Jorge Abad, David Martinez-Miera, Javier Suarez, *33rd Finance Forum of the Spanish Finance Association*
+**Endogenous Bank Risk Heterogeneity and the Anatomy of Systemic Fragility** by Jorge Abad, David Martinez-Miera, Javier Suarez, *33rd Finance Forum of the Spanish Finance Association* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_SFF_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
-**Platform Credit, Advertising, and Customer Capital** by Matthias Efing, Yi Huang, Ruobing Han, Qi Sun, Daniel Yi Xu, *EUROFIDAI-ESSEC Paris December 2025 Finance Meeting*
+**Platform Credit, Advertising, and Customer Capital** by Matthias Efing, Yi Huang, Ruobing Han, Qi Sun, Daniel Yi Xu, *EUROFIDAI-ESSEC Paris December 2025 Finance Meeting* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_ESSEC_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
-**How Do Lenders Manage Collateral Illiquidity?** by Francisco Amaral and Gianmarco Ruzzier, *10th MadBar Workshop on Banking and Corporate Finance*
+**How Do Lenders Manage Collateral Illiquidity?** by Francisco Amaral and Gianmarco Ruzzier, *10th MadBar Workshop on Banking and Corporate Finance* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_MadBar_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
-**Poison Bonds** by Rex Wang Renjie and Shuo Xia, *Third Aarhus Workshop on Strategic Interaction in Corporate Finance*
+**Poison Bonds** by Rex Wang Renjie and Shuo Xia, *Third Aarhus Workshop on Strategic Interaction in Corporate Finance* <span class="paper-resources"><span class="paper-resource"><a href="files/slides/Giometti_Aarhus_Discussion.pdf" target="_blank" rel="noopener">Slides</a></span></span>
 
 **Bank Specialization in Lending to New Firms** by Diana Bonfim, Ralph De Haas, Alexandra Matyunina, Steven Ongena, *32nd Finance Forum of the Spanish Finance Association*
 
